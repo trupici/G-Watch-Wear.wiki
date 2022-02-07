@@ -28,3 +28,8 @@ Go through all smart watch types settings and switch off settings
 ![image](https://user-images.githubusercontent.com/58828838/152876560-740a4737-db3d-466b-a956-f7b649b5fdbd.png)
 
 and so on…
+
+
+***
+
+xDrip+ is enabled in In G-Watch Wear App Data source settings in default, so no action is needed here.

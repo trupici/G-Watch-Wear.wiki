@@ -1,7 +1,7 @@
 Supported CGM apps
 * [Glimp](Glimp-Configuration)
 * [xDrip+](xDrip+-Configuration)
-* [Diabox](Diabox)
+* [Diabox](Diabox-Configuration)
 * [BYOD](BYOD)
 * [AndroidAPS](AndroidAPS)
 * [Nightscout](Nightscout)

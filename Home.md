@@ -21,7 +21,7 @@ G-Watch Wear App can't work without a 3rd party CGM application. To get BG data 
 ## DISCLAIMER
 By using this application, you agree to the following terms and conditions:
 
-G-WATCH MUST NOT be used to make medical decisions. DO NOT use or rely on this system for treatment decisions or use as a substitute for professional healthcare judgement. Always seek the advice of a qualified healthcare professional for any medical questions. Use this software at your own risk.
+G-WATCH WEAR APP  MUST NOT be used to make medical decisions. DO NOT use or rely on this system for treatment decisions or use as a substitute for professional healthcare judgement. Always seek the advice of a qualified healthcare professional for any medical questions. Use this software at your own risk.
 
 THIS PROGRAM IS PROVIDED FREE OF CHARGE. THIS PROGRAM IS PROVIDED \'AS IS\' WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL SERVICING, REPAIR OR CORRECTION.
 

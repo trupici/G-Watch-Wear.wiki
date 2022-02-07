@@ -7,7 +7,7 @@ Open the G-Watch Wear App Data source settings. Scroll down to Nightscout settin
 
 
 
-If you have your application hosted on Heroku, enter the URL in the following form: https://app-name.herokuapp.com
+If you have your application hosted on Heroku, enter the URL in the following form: `https://app-name.herokuapp.com`
 
 
 In this case you usually don’t need to enter API Secret as no data is uploaded to the server. You can also append path "/api/v1", otherwise it will be added automatically.  

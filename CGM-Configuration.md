@@ -4,5 +4,5 @@ Supported CGM apps
 * [Diabox](Diabox-Configuration)
 * [BYOD](BYOD-Configuration)
 * [AndroidAPS](AndroidAPS-Configuration)
-* [Nightscout](Nightscout)
-* [Dexcom Share](Dexcom-Share)
+* [Nightscout](Nightscout-Configuration)
+* [Dexcom Share](Dexcom-Share-Configuration)

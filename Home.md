@@ -16,3 +16,25 @@ G-Watch Wear App can't work without a 3rd party CGM application. To get BG data 
 ### [G-Watch Wear App Configuration](Configuration)
 
 
+***
+
+## DISCLAIMER
+By using this application, you agree to the following terms and conditions:
+
+G-WATCH MUST NOT be used to make medical decisions. DO NOT use or rely on this system for treatment decisions or use as a substitute for professional healthcare judgement. Always seek the advice of a qualified healthcare professional for any medical questions. Use this software at your own risk.
+
+THIS PROGRAM IS PROVIDED FREE OF CHARGE. THIS PROGRAM IS PROVIDED \'AS IS\' WITHOUT WARRANTIES OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL SERVICING, REPAIR OR CORRECTION.
+
+This software is not associated with or endorsed by any equipment manufacturer and all trademarks are those of their respective owners.
+
+***
+
+## License
+Copyright 2021 Juraj Antal  
+<br>
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  
+<br>
+[http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)  
+<br>
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.

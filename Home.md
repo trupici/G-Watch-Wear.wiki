@@ -9,8 +9,8 @@ This app is primary focused on Galaxy Watch 4 models as a direct successor of pr
 
 G-Watch Wear App can't work without a 3rd party CGM application. To get BG data to G-Watch App, you need to choose one of the supported CGM apps and configure it to send data to G-Watch. Alternatively, you can use G-Watch built-in client to poll Nightscout or Dexcom Share web applications and get BG data from there.
 
-## [G-Watch Wear App Installation](Installation)
-## [CGM App Configuration](CGM-Configuration)
-## [G-Watch Wear App Configuration](Configuration)
+### [G-Watch Wear App Installation](Installation)
+### [CGM App Configuration](CGM-Configuration)
+### [G-Watch Wear App Configuration](Configuration)
 
 

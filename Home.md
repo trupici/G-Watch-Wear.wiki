@@ -5,6 +5,6 @@ G-Watch Wear App is a bridge between your CGM app and your Samsung WearOS watch.
 
 This app is primary focused on Glaxy Watch 4 models as a direct successor of previous TizenOS Galaxy models where the original G-Watch App was used.
 
-## Version 0.9.0 Release Notes
+## [Version 0.9.0 Release Notes](Version 0.9.0 Release Notes)
 
 

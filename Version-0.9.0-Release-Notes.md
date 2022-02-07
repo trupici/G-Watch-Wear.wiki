@@ -1,4 +1,3 @@
-# Version 0.9.0 Release Notes
 
 This is the first release of G-Watch App for Galaxy watch models running on WearOS.
 

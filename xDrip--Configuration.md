@@ -33,3 +33,7 @@ and so on…
 ***
 
 xDrip+ is enabled in In G-Watch Wear App Data source settings in default, so no action is needed here.
+
+***
+### Troubleshooting
+Sometimes, it is necessary to restart xDrip+ to apply new settings. To restart xDrip+ app either force stop the app and then open again or restart the phone. To force stop the app, long tap on its icon to show context menu and there select info where you can force stop the app. 

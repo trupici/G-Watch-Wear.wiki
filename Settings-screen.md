@@ -1,4 +1,4 @@
-![Screenshot_20220210-213212_G-Watch Wear App](https://user-images.githubusercontent.com/58828838/153499551-306f1cf7-dd45-41fb-9415-0483d46862c2.jpg)
+![Screenshot_20220210-213212_G-Watch Wear App](https://user-images.githubusercontent.com/58828838/153501726-929cd8ab-ad24-4d5f-a158-1bcfc603961c.jpg)
 
 Here you can find settings for the mobile app and settings that are shared between the mobile app and the watch face.  
 

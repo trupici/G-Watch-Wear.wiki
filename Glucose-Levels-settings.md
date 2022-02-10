@@ -1,4 +1,4 @@
-![Screenshot_20220210-213051_G-Watch Wear App](https://user-images.githubusercontent.com/58828838/153503713-35a808d0-dc06-49ce-a18b-179b84ceebac.jpg)
+![Screenshot_20220210-213051_G-Watch Wear App](https://user-images.githubusercontent.com/58828838/153506848-ae44cb0b-2e62-4174-a7d2-bad0379bd6b4.jpg)
 
 Glucose Level settings allow you to select glucose units and thresholds for individual levels. These values will be used everywhere - in mobile app, app widget and watch face.  
 

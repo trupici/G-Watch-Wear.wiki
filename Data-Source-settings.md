@@ -10,4 +10,4 @@ If you do not follow another person, always prefer to use local CGM app data sou
 
 ***
 
-Refer to [CGM Application Configuration] to see how to configure the selected data source.
+Refer to [CGM Configuration](CGM-Configuration) to see how to configure the selected data source.

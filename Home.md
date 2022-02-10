@@ -13,7 +13,7 @@ G-Watch Wear App can't work without a 3rd party CGM application. To get BG data 
 
 ### [G-Watch Wear App Installation](Installation)
 ### [CGM App Configuration](CGM-Configuration)
-### [G-Watch Wear App Configuration](Configuration)
+### [G-Watch Wear App Configuration](App-Configuration)
 
 
 ***

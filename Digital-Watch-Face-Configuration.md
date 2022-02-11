@@ -15,4 +15,10 @@ Currently there is only one background type for Digital watch face.
 On complication page use long press to open complication selection menu. Use single short tap to select another complication position. Scroll down to see more configuration options. You can set custom border and background, the background shape depends on the selected border type.  
 
 
+
+To apply color settings in color wheel selector, tap the right half of the middle circle:  
+
+![color_picker](https://user-images.githubusercontent.com/58828838/153679268-343a19fd-ea89-45d4-88fb-15f5206c95c8.png)
+
+
 ### *TODO*

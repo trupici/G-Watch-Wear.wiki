@@ -16,7 +16,7 @@ On complication page use long press to open complication selection menu. Use sin
 
 
 
-To apply color settings in color wheel selector, tap the right half of the middle circle:  
+To apply color settings in color wheel selector, tap the right half of the inner circle:  
 
 ![color_picker](https://user-images.githubusercontent.com/58828838/153679268-343a19fd-ea89-45d4-88fb-15f5206c95c8.png)
 

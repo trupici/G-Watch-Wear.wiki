@@ -52,3 +52,14 @@ To cancel color picker without any change to the current color, press back butto
 
 
 ### *TODO*  
+
+
+***
+
+## Trend arrows
+
+In default, there is a blue square painted around the 45up and 45down trend arrows. This is not a bug or a feature of G-Watch, it is a feature of system fonts used on the watch.  
+
+If you want to get rid of this blue square around the arrows, open system settings on the watch, go to Display settings, scroll down to Font settings and change Font style. For example "Samsung One" font style works very well, you won't see any blue square around BG trend arrow any more...
+
+![font_style](https://user-images.githubusercontent.com/58828838/153723062-9d027772-7038-43c4-b0c5-5cf8f0a6bb06.png)

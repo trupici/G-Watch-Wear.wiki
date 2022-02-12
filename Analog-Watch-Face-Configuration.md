@@ -1,19 +1,4 @@
 ![Screenshot_20220210_221315_sysui](https://user-images.githubusercontent.com/58828838/153497787-8bfe3bd5-cd85-4660-a541-536ad7085868.png)
 
-G-Watch Wear watch face is configured directly on the watch. Long tap the watch screen to show watch face selection menu and press "Customize" button enter watch face configuration.  
-
-
-Use horizontal swipes to change the configuration page. Current page is indicated with page (dot) indicator on the top. Use bezel or vertical swipes to move between configuration options on a page.  
-
-
-Us back button to return to the watch face, changes will be applied immediately.  
-
-On complication page use long press to open complication selection menu. Use single short tap to select another complication position. Scroll down to see more configuration options. You can set custom border and background, the background shape depends on the selected border type.  
-
-
-To apply color settings in color wheel selector, tap the right half of the inner circle:  
-
-![color_picker](https://user-images.githubusercontent.com/58828838/153679268-343a19fd-ea89-45d4-88fb-15f5206c95c8.png)
-
 
 ### *TODO*

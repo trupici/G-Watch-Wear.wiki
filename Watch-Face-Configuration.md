@@ -51,9 +51,6 @@ To cancel color picker without any change to the current color, press back butto
 
 
 
-### *TODO*  
-
-
 ***
 
 ## Trend arrows

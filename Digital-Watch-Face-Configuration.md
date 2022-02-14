@@ -24,6 +24,8 @@ The color of indicator bar is the same as the complication text color - if you c
 The two bottom complication positions are bigger, use them for any complication you like (date, etc...).
 
 
+Scroll down for more configuration options. You can set complication border shape, border color, text (data) color and background color. Note that background shape depends on current border type even if no border is painted (transparent border color).  
+
 
 
 ### *TODO*

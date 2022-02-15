@@ -60,3 +60,18 @@ G-Watch Wear App uses arrow characters for trend arrows. Some fonts has a blue s
 If you want to get rid of this blue square around the arrows, change the system font style: open system settings on the watch, go to Display settings, scroll down to Font settings and change Font style. For example "Samsung One" font style works very well, you won't see any blue square around BG trend arrow any more...
 
 ![font_style](https://user-images.githubusercontent.com/58828838/153723062-9d027772-7038-43c4-b0c5-5cf8f0a6bb06.png)
+
+## Complication Provider
+
+If you don't like G-Watch watch faces and you don't care about BG graph, you can use G-Watch Wear App built-in complication provider to get BG values to your favorite watch face.   
+
+In your favorite watch face select the G-Watch BG Provider complication:
+
+![Screenshot_20220213_183703_sysui](https://user-images.githubusercontent.com/58828838/153967518-5438ea62-60a5-43f3-a4ff-dbc66f675fbc.png)
+
+
+The following example shows its usage in Samsung Digital watch face distributed with GW4 watch (top-left complication):
+
+![Screenshot_20220213_183720_sysui](https://user-images.githubusercontent.com/58828838/153967596-317ce713-011b-4db9-8e7f-9332cd90993c.png)
+
+

@@ -1,3 +1,4 @@
+
 # G-Watch Wear App
 
 G-Watch Wear App is a bridge between your CGM app and your Samsung WearOS watch. It collects glucose values provided by 3rd party CGM applications (Glimp, XDrip+, DiaBox, AndroidAPS, NightScout, Dexcom Share, etc...) and sends collected data to the watch. G-Watch watch faces then display received values to its user.
@@ -38,3 +39,9 @@ Licensed under the Apache License, Version 2.0 (the "License"); you may not use 
 <br>
 Unless required by applicable law or agreed to in writing, software
 distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+
+***
+
+![image](https://user-images.githubusercontent.com/58828838/162624660-d6b64a8b-98d1-4ed9-a842-693e0d97d086.png "Donate")  
+If you like the app you can donate to my [PayPal account](https://paypal.me/JurajAntal)
+

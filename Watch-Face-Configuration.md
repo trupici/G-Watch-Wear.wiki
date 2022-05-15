@@ -75,3 +75,7 @@ The following example shows its usage in Samsung Digital watch face distributed 
 ![Screenshot_20220213_183720_sysui](https://user-images.githubusercontent.com/58828838/153967596-317ce713-011b-4db9-8e7f-9332cd90993c.png)
 
 
+If you want to see the BG graph then tap on the G-Watch complication. It opens a screen with the BG graph:  
+
+![image](https://user-images.githubusercontent.com/58828838/168462380-30f726fc-457b-494a-ba51-c660575454e8.png)
+

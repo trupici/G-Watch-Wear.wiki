@@ -11,19 +11,19 @@ This app is primary focused on Galaxy Watch 4 and later models as a successor of
 
 G-Watch Wear App can't work without a 3rd party CGM application. To get BG readings to G-Watch App, you need to choose one of the supported CGM apps and configure it to send data to G-Watch. Alternatively, you can use G-Watch built-in client to poll Nightscout, Dexcom Share or LibreLink web applications and get BG readings from there.
 
-### [G-Watch Wear App Installation](Installation)
-### [CGM App Configuration](CGM-Configuration)
-### [G-Watch Wear App Configuration](App-Configuration)
+### [G-Watch Wear App Installation](wiki/Installation)
+### [CGM App Configuration](wiki/CGM-Configuration)
+### [G-Watch Wear App Configuration](wiki/App-Configuration)
 
 ***
 
 ## Previous Releases
 
-## [Version 0.9.4 Release Notes](Version-0.9.4-Release-Notes)
-## [Version 0.9.3 Release Notes](Version-0.9.3-Release-Notes)
-## [Version 0.9.2 Release Notes](Version-0.9.2-Release-Notes)
-## [Version 0.9.1 Release Notes](Version-0.9.1-Release-Notes)
-## [Version 0.9.0 Release Notes](Version-0.9.0-Release-Notes)
+## [Version 0.9.4 Release Notes](wiki/Version-0.9.4-Release-Notes)
+## [Version 0.9.3 Release Notes](wiki/Version-0.9.3-Release-Notes)
+## [Version 0.9.2 Release Notes](wiki/Version-0.9.2-Release-Notes)
+## [Version 0.9.1 Release Notes](wiki/Version-0.9.1-Release-Notes)
+## [Version 0.9.0 Release Notes](wiki/Version-0.9.0-Release-Notes)
 
 ***
 

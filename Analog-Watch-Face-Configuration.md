@@ -1,6 +1,6 @@
 ![Screenshot_20220210_221315_sysui](https://user-images.githubusercontent.com/58828838/153497787-8bfe3bd5-cd85-4660-a541-536ad7085868.png)
 
-Please, refer to [Watch Face Configuration](wiki/Watch-Face-Configuration) for general instructions how to navigate in watch face configuration and how to use its components.  
+Please, refer to [Watch Face Configuration](Watch-Face-Configuration) for general instructions how to navigate in watch face configuration and how to use its components.  
 
 
 **Note:** After watch face activation you need to wait for the next BG reading to see BG value. In current version no back-filling is supported.   

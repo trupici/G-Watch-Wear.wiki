@@ -39,7 +39,7 @@ This software is not associated with or endorsed by any equipment manufacturer a
 ***
 
 ## License
-Copyright 2021-2022 Juraj Antal  
+Copyright 2021-2023 Juraj Antal  
 <br>
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at  
 <br>

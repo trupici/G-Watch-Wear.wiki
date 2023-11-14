@@ -1,6 +1,19 @@
 
 # G-Watch Wear App
 
+
+```math
+\Huge{\textcolor{red}{\textsf{The watch face app has been temporarily removed from the Google Play Store}}} 
+```
+```math
+\Huge{\textcolor{red}{\textsf{due to new requirements put on design and UI control.}}}
+```
+```math
+\Huge{\textcolor{red}{\textsf{I'm working on an early fix...}}}
+```
+
+***
+
 G-Watch Wear App is a bridge between your CGM app and your Samsung WearOS watch. It collects glucose values provided by 3rd party CGM applications (Glimp, XDrip+, DiaBox, Juggluco, AndroidAPS, NightScout, Dexcom Share, LibreLink, etc...) and sends collected data to the watch. G-Watch watch faces then display received values to its user.
 
 

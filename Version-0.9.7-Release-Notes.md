@@ -1,3 +1,4 @@
+Changes and new features in version 0.9.7:
 
 Mobile app:
 - fix for LibreLink client timing

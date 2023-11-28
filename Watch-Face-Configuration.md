@@ -79,3 +79,5 @@ If you want to see the BG graph then tap on the G-Watch complication. It opens a
 
 ![image](https://user-images.githubusercontent.com/58828838/168462380-30f726fc-457b-494a-ba51-c660575454e8.png)
 
+
+On some non-Samsung Wear OS watch the complication can be rendered so that the BG value is smaller than the delta text. In this case use the 'Swap complication text' option on the BG Panel configuration page (at the very bottom of the options list).
